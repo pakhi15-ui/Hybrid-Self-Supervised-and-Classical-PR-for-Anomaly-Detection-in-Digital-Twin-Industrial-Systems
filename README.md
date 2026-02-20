@@ -1,0 +1,2 @@
+# Hybrid-Self-Supervised-and-Classical-PR-for-Anomaly-Detection-in-Digital-Twin-Industrial-Systems
+A hybrid framework combining self-supervised learning and classical pattern recognition for real-time anomaly detection in industrial digital twin environments. The system learns normal operational patterns from unlabelled sensor data and flags deviations before they escalate into equipment failures. 
